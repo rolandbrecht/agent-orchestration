@@ -7,5 +7,15 @@
   },
   "homepage": "https://github.com/rolandbrecht/agent-orchestration",
   "repository": "https://github.com/rolandbrecht/agent-orchestration",
-  "keywords": ["herdr", "herdr-core", "hc", "orchestration", "multi-agent", "coordinator", "codex", "claude"]
+  "keywords": [
+    "herdr",
+    "herdr-core",
+    "hc",
+    "orchestration",
+    "multi-agent",
+    "coordinator",
+    "codex",
+    "claude"
+  ],
+  "license": "MIT"
 }

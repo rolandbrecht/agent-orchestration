@@ -71,9 +71,6 @@ The two skills must sit in sibling folders (`skills/coordinator/` and
 - `coordinator/references/models.md` replaces the model defaults of `parallel-goal-fleet` during a
   coordinator run.
 - `parallel-goal-fleet/SKILL.md` copies its model defaults from `coordinator/references/models.md`.
-- `coordinator/references/models.md` names a `council` skill as the source of the review panel
-  rules. That skill is not part of this plugin. The rules are written out in full in `models.md`,
-  so the plugin works without it.
 - Inside each skill, paths to `references/`, `templates/` and `scripts/` are relative to the skill
   folder, not to your project.
 
@@ -111,3 +108,7 @@ skills/
   coordinator/         SKILL.md, references/, scripts/, templates/
   parallel-goal-fleet/ SKILL.md, references/, agents/openai.yaml (Codex metadata)
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
