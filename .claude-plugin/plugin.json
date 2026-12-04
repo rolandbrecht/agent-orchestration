@@ -1,0 +1,11 @@
+{
+  "name": "agent-orchestration",
+  "description": "Orchestration skills for the Herdr app (herdr-core, hc): run Claude, Codex and PI workers in persistent terminals, and coordinate a delivery run with lanes, reviews, gates and shipping.",
+  "version": "0.1.0",
+  "author": {
+    "name": "rolandbrecht"
+  },
+  "homepage": "https://github.com/rolandbrecht/agent-orchestration",
+  "repository": "https://github.com/rolandbrecht/agent-orchestration",
+  "keywords": ["herdr", "herdr-core", "hc", "orchestration", "multi-agent", "coordinator", "codex", "claude"]
+}

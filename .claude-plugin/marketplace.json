@@ -1,0 +1,15 @@
+{
+  "name": "agent-orchestration",
+  "owner": {
+    "name": "rolandbrecht"
+  },
+  "metadata": {
+    "description": "Claude marketplace catalog for the agent-orchestration plugin (Herdr app)."
+  },
+  "plugins": [
+    {
+      "name": "agent-orchestration",
+      "source": "./"
+    }
+  ]
+}
